@@ -1,0 +1,3 @@
+{
+  "csv": "# SYNTHETIC DATA - not real AWS billing. Created for the Ergo cost-spike demo.\nservice,previous_week_usd,current_week_usd\nAmazon EC2,42,45\nAmazon S3,12,13\nAmazon CloudWatch,18,64\n"
+}

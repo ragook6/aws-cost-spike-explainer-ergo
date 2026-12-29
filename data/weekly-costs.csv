@@ -1,0 +1,5 @@
+# SYNTHETIC DATA - not real AWS billing. Created for the Ergo cost-spike demo.
+service,previous_week_usd,current_week_usd
+Amazon EC2,42,45
+Amazon S3,12,13
+Amazon CloudWatch,18,64

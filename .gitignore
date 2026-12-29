@@ -1,0 +1,9 @@
+node_modules/
+cdk.out/
+cdk.context.json
+*.js.map
+.env*
+*.pem
+*.key
+response.json
+.DS_Store

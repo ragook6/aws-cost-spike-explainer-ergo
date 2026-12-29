@@ -1,0 +1,25 @@
+{
+  "name": "aws-cost-spike-explainer-ergo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flags a week-over-week AWS cost spike and has Amazon Ergo on Amazon Bedrock explain it, deployed with AWS CDK",
+  "license": "Apache-2.0",
+  "scripts": {
+    "typecheck": "tsc",
+    "test": "node --test test/handler.test.js",
+    "synth": "cdk synth",
+    "diff": "cdk diff",
+    "deploy": "cdk deploy",
+    "destroy": "cdk destroy"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.280.0",
+    "constructs": "^10.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "aws-cdk": "^2.1152.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
